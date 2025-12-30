@@ -164,7 +164,7 @@ schema = [
     bigquery.SchemaField('customer_id', 'INTEGER'),
     bigquery.SchemaField('staff_id', 'INTEGER'),
     bigquery.SchemaField('rental_id', 'INTEGER'),
-    bigquery.SchemaField('payment_amount', 'DATETIME'),
+    bigquery.SchemaField('payment_amount', 'NUMERIC'),
 
     ]
 
